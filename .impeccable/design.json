@@ -1,0 +1,561 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-27T00:14:51.320Z",
+  "title": "Design System: Miranda · Portfolio",
+  "extensions": {
+    "colorMeta": {
+      "night-ground": {
+        "role": "neutral",
+        "displayName": "Night Ground",
+        "canonical": "#101522",
+        "tonalRamp": [
+          "oklch(15% 0.005 265)",
+          "oklch(27% 0.017 265)",
+          "oklch(39% 0.029 265)",
+          "oklch(51% 0.030 265)",
+          "oklch(63% 0.030 265)",
+          "oklch(75% 0.025 265)",
+          "oklch(86% 0.014 265)",
+          "oklch(95% 0.005 265)"
+        ]
+      },
+      "night-panel": {
+        "role": "neutral",
+        "displayName": "Night Panel",
+        "canonical": "#181f30",
+        "tonalRamp": [
+          "oklch(15% 0.005 265)",
+          "oklch(27% 0.017 265)",
+          "oklch(39% 0.029 265)",
+          "oklch(51% 0.030 265)",
+          "oklch(63% 0.030 265)",
+          "oklch(75% 0.025 265)",
+          "oklch(86% 0.014 265)",
+          "oklch(95% 0.005 265)"
+        ]
+      },
+      "night-inset": {
+        "role": "neutral",
+        "displayName": "Night Inset",
+        "canonical": "#20293b",
+        "tonalRamp": [
+          "oklch(15% 0.005 265)",
+          "oklch(27% 0.017 265)",
+          "oklch(39% 0.029 265)",
+          "oklch(51% 0.030 265)",
+          "oklch(63% 0.030 265)",
+          "oklch(75% 0.025 265)",
+          "oklch(86% 0.014 265)",
+          "oklch(95% 0.005 265)"
+        ]
+      },
+      "signage-ivory": {
+        "role": "neutral",
+        "displayName": "Signage Ivory",
+        "canonical": "#f5f2e8",
+        "tonalRamp": [
+          "oklch(15% 0.003 90)",
+          "oklch(27% 0.011 90)",
+          "oklch(39% 0.019 90)",
+          "oklch(51% 0.020 90)",
+          "oklch(63% 0.020 90)",
+          "oklch(75% 0.017 90)",
+          "oklch(86% 0.009 90)",
+          "oklch(95% 0.003 90)"
+        ]
+      },
+      "platform-mist": {
+        "role": "neutral",
+        "displayName": "Platform Mist",
+        "canonical": "#b9c2d3",
+        "tonalRamp": [
+          "oklch(15% 0.005 260)",
+          "oklch(27% 0.017 260)",
+          "oklch(39% 0.029 260)",
+          "oklch(51% 0.030 260)",
+          "oklch(63% 0.030 260)",
+          "oklch(75% 0.025 260)",
+          "oklch(86% 0.014 260)",
+          "oklch(95% 0.005 260)"
+        ]
+      },
+      "rail-slate": {
+        "role": "neutral",
+        "displayName": "Rail Slate",
+        "canonical": "#637087",
+        "tonalRamp": [
+          "oklch(15% 0.007 260)",
+          "oklch(27% 0.023 260)",
+          "oklch(39% 0.039 260)",
+          "oklch(51% 0.040 260)",
+          "oklch(63% 0.040 260)",
+          "oklch(75% 0.033 260)",
+          "oklch(86% 0.019 260)",
+          "oklch(95% 0.007 260)"
+        ]
+      },
+      "house-amber": {
+        "role": "primary",
+        "displayName": "House Amber",
+        "canonical": "#ffc482",
+        "tonalRamp": [
+          "oklch(15% 0.020 65)",
+          "oklch(27% 0.068 65)",
+          "oklch(39% 0.116 65)",
+          "oklch(51% 0.120 65)",
+          "oklch(63% 0.120 65)",
+          "oklch(75% 0.100 65)",
+          "oklch(86% 0.056 65)",
+          "oklch(95% 0.020 65)"
+        ]
+      },
+      "day-ground": {
+        "role": "neutral",
+        "displayName": "Day Ground",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "oklch(15% 0.000 90)",
+          "oklch(27% 0.000 90)",
+          "oklch(39% 0.000 90)",
+          "oklch(51% 0.000 90)",
+          "oklch(63% 0.000 90)",
+          "oklch(75% 0.000 90)",
+          "oklch(86% 0.000 90)",
+          "oklch(95% 0.000 90)"
+        ]
+      },
+      "day-panel": {
+        "role": "neutral",
+        "displayName": "Day Panel",
+        "canonical": "#f4f3ef",
+        "tonalRamp": [
+          "oklch(15% 0.001 90)",
+          "oklch(27% 0.005 90)",
+          "oklch(39% 0.008 90)",
+          "oklch(51% 0.008 90)",
+          "oklch(63% 0.008 90)",
+          "oklch(75% 0.007 90)",
+          "oklch(86% 0.004 90)",
+          "oklch(95% 0.001 90)"
+        ]
+      },
+      "day-inset": {
+        "role": "neutral",
+        "displayName": "Day Inset",
+        "canonical": "#ebe9e2",
+        "tonalRamp": [
+          "oklch(15% 0.002 90)",
+          "oklch(27% 0.006 90)",
+          "oklch(39% 0.010 90)",
+          "oklch(51% 0.010 90)",
+          "oklch(63% 0.010 90)",
+          "oklch(75% 0.008 90)",
+          "oklch(86% 0.005 90)",
+          "oklch(95% 0.002 90)"
+        ]
+      },
+      "day-ink": {
+        "role": "neutral",
+        "displayName": "Day Ink",
+        "canonical": "#1b2230",
+        "tonalRamp": [
+          "oklch(15% 0.005 265)",
+          "oklch(27% 0.017 265)",
+          "oklch(39% 0.029 265)",
+          "oklch(51% 0.030 265)",
+          "oklch(63% 0.030 265)",
+          "oklch(75% 0.025 265)",
+          "oklch(86% 0.014 265)",
+          "oklch(95% 0.005 265)"
+        ]
+      },
+      "day-muted": {
+        "role": "neutral",
+        "displayName": "Day Muted",
+        "canonical": "#4e5869",
+        "tonalRamp": [
+          "oklch(15% 0.005 260)",
+          "oklch(27% 0.017 260)",
+          "oklch(39% 0.029 260)",
+          "oklch(51% 0.030 260)",
+          "oklch(63% 0.030 260)",
+          "oklch(75% 0.025 260)",
+          "oklch(86% 0.014 260)",
+          "oklch(95% 0.005 260)"
+        ]
+      },
+      "day-rail": {
+        "role": "neutral",
+        "displayName": "Day Rail",
+        "canonical": "#717887",
+        "tonalRamp": [
+          "oklch(15% 0.005 260)",
+          "oklch(27% 0.017 260)",
+          "oklch(39% 0.029 260)",
+          "oklch(51% 0.030 260)",
+          "oklch(63% 0.030 260)",
+          "oklch(75% 0.025 260)",
+          "oklch(86% 0.014 260)",
+          "oklch(95% 0.005 260)"
+        ]
+      },
+      "house-amber-day": {
+        "role": "primary",
+        "displayName": "House Amber (day)",
+        "canonical": "#794400",
+        "tonalRamp": [
+          "oklch(15% 0.020 60)",
+          "oklch(27% 0.068 60)",
+          "oklch(39% 0.116 60)",
+          "oklch(51% 0.120 60)",
+          "oklch(63% 0.120 60)",
+          "oklch(75% 0.100 60)",
+          "oklch(86% 0.056 60)",
+          "oklch(95% 0.020 60)"
+        ]
+      },
+      "line-rosa": {
+        "role": "line",
+        "displayName": "Rosa Mexicano",
+        "canonical": "#ff589a",
+        "tonalRamp": [
+          "oklch(15% 0.033 0)",
+          "oklch(27% 0.113 0)",
+          "oklch(39% 0.193 0)",
+          "oklch(51% 0.200 0)",
+          "oklch(63% 0.200 0)",
+          "oklch(75% 0.167 0)",
+          "oklch(86% 0.093 0)",
+          "oklch(95% 0.033 0)"
+        ]
+      },
+      "line-rosa-day": {
+        "role": "line",
+        "displayName": "Rosa Mexicano (day)",
+        "canonical": "#a8205b",
+        "tonalRamp": [
+          "oklch(15% 0.033 0)",
+          "oklch(27% 0.113 0)",
+          "oklch(39% 0.193 0)",
+          "oklch(51% 0.200 0)",
+          "oklch(63% 0.200 0)",
+          "oklch(75% 0.167 0)",
+          "oklch(86% 0.093 0)",
+          "oklch(95% 0.033 0)"
+        ]
+      },
+      "line-naranja": {
+        "role": "line",
+        "displayName": "Naranja",
+        "canonical": "#ff913f",
+        "tonalRamp": [
+          "oklch(15% 0.028 50)",
+          "oklch(27% 0.096 50)",
+          "oklch(39% 0.164 50)",
+          "oklch(51% 0.170 50)",
+          "oklch(63% 0.170 50)",
+          "oklch(75% 0.142 50)",
+          "oklch(86% 0.079 50)",
+          "oklch(95% 0.028 50)"
+        ]
+      },
+      "line-naranja-day": {
+        "role": "line",
+        "displayName": "Naranja (day)",
+        "canonical": "#984300",
+        "tonalRamp": [
+          "oklch(15% 0.025 50)",
+          "oklch(27% 0.085 50)",
+          "oklch(39% 0.145 50)",
+          "oklch(51% 0.150 50)",
+          "oklch(63% 0.150 50)",
+          "oklch(75% 0.125 50)",
+          "oklch(86% 0.070 50)",
+          "oklch(95% 0.025 50)"
+        ]
+      },
+      "line-verde": {
+        "role": "line",
+        "displayName": "Verde",
+        "canonical": "#68de91",
+        "tonalRamp": [
+          "oklch(15% 0.025 150)",
+          "oklch(27% 0.085 150)",
+          "oklch(39% 0.145 150)",
+          "oklch(51% 0.150 150)",
+          "oklch(63% 0.150 150)",
+          "oklch(75% 0.125 150)",
+          "oklch(86% 0.070 150)",
+          "oklch(95% 0.025 150)"
+        ]
+      },
+      "line-verde-day": {
+        "role": "line",
+        "displayName": "Verde (day)",
+        "canonical": "#216a3d",
+        "tonalRamp": [
+          "oklch(15% 0.020 150)",
+          "oklch(27% 0.068 150)",
+          "oklch(39% 0.116 150)",
+          "oklch(51% 0.120 150)",
+          "oklch(63% 0.120 150)",
+          "oklch(75% 0.100 150)",
+          "oklch(86% 0.056 150)",
+          "oklch(95% 0.020 150)"
+        ]
+      },
+      "line-amarillo": {
+        "role": "line",
+        "displayName": "Amarillo",
+        "canonical": "#f9cd55",
+        "tonalRamp": [
+          "oklch(15% 0.025 88)",
+          "oklch(27% 0.085 88)",
+          "oklch(39% 0.145 88)",
+          "oklch(51% 0.150 88)",
+          "oklch(63% 0.150 88)",
+          "oklch(75% 0.125 88)",
+          "oklch(86% 0.070 88)",
+          "oklch(95% 0.025 88)"
+        ]
+      },
+      "line-amarillo-day": {
+        "role": "line",
+        "displayName": "Amarillo (day)",
+        "canonical": "#785500",
+        "tonalRamp": [
+          "oklch(15% 0.020 80)",
+          "oklch(27% 0.068 80)",
+          "oklch(39% 0.116 80)",
+          "oklch(51% 0.120 80)",
+          "oklch(63% 0.120 80)",
+          "oklch(75% 0.100 80)",
+          "oklch(86% 0.056 80)",
+          "oklch(95% 0.020 80)"
+        ]
+      },
+      "line-obra": {
+        "role": "line",
+        "displayName": "Obra Grey",
+        "canonical": "#a7afbf",
+        "tonalRamp": [
+          "oklch(15% 0.003 265)",
+          "oklch(27% 0.011 265)",
+          "oklch(39% 0.019 265)",
+          "oklch(51% 0.020 265)",
+          "oklch(63% 0.020 265)",
+          "oklch(75% 0.017 265)",
+          "oklch(86% 0.009 265)",
+          "oklch(95% 0.003 265)"
+        ]
+      },
+      "line-obra-day": {
+        "role": "line",
+        "displayName": "Obra Grey (day)",
+        "canonical": "#555e6e",
+        "tonalRamp": [
+          "oklch(15% 0.005 265)",
+          "oklch(27% 0.017 265)",
+          "oklch(39% 0.029 265)",
+          "oklch(51% 0.030 265)",
+          "oklch(63% 0.030 265)",
+          "oklch(75% 0.025 265)",
+          "oklch(86% 0.014 265)",
+          "oklch(95% 0.005 265)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Home headline only."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section titles."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Line names on plaques, card titles."
+      },
+      "tagline": {
+        "displayName": "Tagline",
+        "purpose": "One-line project promise under a line."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Running text, max 70ch."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Station names, status pills, controls."
+      },
+      "data": {
+        "displayName": "Data",
+        "purpose": "Numbers and machine values only."
+      }
+    },
+    "shadows": [],
+    "motion": [
+      {
+        "name": "rail-draw",
+        "value": "700ms cubic-bezier(.16, 1, .3, 1), stagger 90ms per line",
+        "purpose": "One-time draw-in of map rails on load; off under reduced motion."
+      },
+      {
+        "name": "line-lift",
+        "value": "transform .2s ease, translateY(-3px)",
+        "purpose": "Hovered or focused map line lifts."
+      },
+      {
+        "name": "line-dim",
+        "value": "opacity .18s ease, to 0.35",
+        "purpose": "Non-focused map lines dim."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "compact",
+        "value": "430px"
+      },
+      {
+        "name": "single-column",
+        "value": "700px"
+      },
+      {
+        "name": "nav-collapse",
+        "value": "850px"
+      },
+      {
+        "name": "map-vertical",
+        "value": "900px"
+      },
+      {
+        "name": "map-mid",
+        "value": "1099px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Control Button",
+      "kind": "button",
+      "refersTo": "button-control",
+      "description": "Default pill control: GitHub, View case study, filters.",
+      "html": "<button class=\"ds-control\">View case study</button>",
+      "css": ".ds-control{min-height:44px;display:inline-flex;align-items:center;gap:.55rem;border:1px solid #637087;border-radius:999px;padding:.5rem 1rem;font:650 1rem Figtree,sans-serif;background:transparent;color:#f5f2e8;cursor:pointer}.ds-control:hover,.ds-control[aria-pressed=true]{background:#20293b}.ds-control:focus-visible{outline:2px solid #ffc482;outline-offset:4px}"
+    },
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "House-amber pill; one per view.",
+      "html": "<button class=\"ds-primary\">Explore work</button>",
+      "css": ".ds-primary{min-height:44px;display:inline-flex;align-items:center;border:1px solid #ffc482;border-radius:999px;padding:.5rem 1rem;font:650 1rem Figtree,sans-serif;background:#ffc482;color:#101522;cursor:pointer}.ds-primary:focus-visible{outline:2px solid #ffc482;outline-offset:4px}"
+    },
+    {
+      "name": "Nav Line",
+      "kind": "nav",
+      "description": "Navigation links as stations on a rail; current station filled amber.",
+      "html": "<nav class=\"ds-navline\"><a href=\"#\" aria-current=\"true\">Work</a><a href=\"#\">The Lab</a><a href=\"#\">About</a><a href=\"#\">Contact</a></nav>",
+      "css": ".ds-navline{position:relative;display:flex;gap:1.75rem;font:400 1rem Figtree,sans-serif}.ds-navline::before{content:\"\";position:absolute;inset:.625rem 0 auto;border-top:2px solid #637087}.ds-navline a{position:relative;display:flex;flex-direction:column;align-items:center;gap:.2rem;min-height:44px;padding:.35rem .25rem .15rem;color:#f5f2e8;text-decoration:none}.ds-navline a::before{content:\"\";width:.65rem;height:.65rem;border-radius:50%;border:2px solid #637087;background:#101522}.ds-navline a:hover{text-decoration:underline}.ds-navline a:focus-visible{outline:2px solid #ffc482;outline-offset:4px}.ds-navline a[aria-current]{color:#ffc482;text-decoration:underline}.ds-navline a[aria-current]::before{background:#ffc482;border-color:#ffc482}"
+    },
+    {
+      "name": "Station Plaques on a Rail",
+      "kind": "custom",
+      "refersTo": "station-plaque",
+      "description": "Rounded-square line-coloured plaques with one pictogram each, on an 8px round-capped rail.",
+      "html": "<div class=\"ds-line\"><span class=\"ds-station\"><svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\"><path d=\"M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2\"/><circle cx=\"9\" cy=\"7\" r=\"4\"/></svg></span><span class=\"ds-station\"><svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\"><path d=\"M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10\"/></svg></span></div>",
+      "css": ".ds-line{position:relative;display:flex;gap:3rem;padding:.5rem}.ds-line::before{content:\"\";position:absolute;left:0;right:0;top:calc(50% - 4px);height:8px;border-radius:999px;background:#ff589a}.ds-station{position:relative;display:grid;place-items:center;width:3rem;height:3rem;border-radius:.5rem;background:#ff589a;color:#101522}"
+    },
+    {
+      "name": "Terminal with Line Plaque",
+      "kind": "card",
+      "refersTo": "work-terminal",
+      "description": "Panel headed by a line-coloured plaque carrying name and status.",
+      "html": "<div class=\"ds-terminal\"><div class=\"ds-plaque\"><strong>DecisionOS</strong><span class=\"ds-status\">In Progress</span></div><div class=\"ds-body\">Illustration · fictional data</div></div>",
+      "css": ".ds-terminal{background:#181f30;border-radius:1rem;overflow:clip;color:#f5f2e8;font:400 1rem Figtree,sans-serif}.ds-plaque{min-height:3rem;padding:.5rem 1rem;background:#ff589a;color:#101522;display:flex;align-items:center;justify-content:space-between;gap:1rem}.ds-plaque strong{font:650 1.4rem Unbounded,sans-serif;letter-spacing:-.035em}.ds-status{border:1px solid currentColor;border-radius:999px;padding:.2rem .65rem;font-size:.85rem;font-weight:700}.ds-body{padding:1.5rem;color:#b9c2d3;font-size:.81rem}"
+    },
+    {
+      "name": "Tech Tag",
+      "kind": "chip",
+      "refersTo": "tech-tag",
+      "description": "Outlined technology tag.",
+      "html": "<ul class=\"ds-tags\"><li>Next.js 16</li><li>Supabase</li><li>Playwright</li></ul>",
+      "css": ".ds-tags{display:flex;flex-wrap:wrap;gap:.4rem .65rem;list-style:none;padding:0;margin:0;font:400 .92rem Figtree,sans-serif;color:#b9c2d3}.ds-tags li{padding:.2rem .5rem;border:1px solid #637087;border-radius:.35rem}"
+    },
+    {
+      "name": "Planned Lab Line",
+      "kind": "custom",
+      "description": "Dashed rail row for a planned concept.",
+      "html": "<a class=\"ds-lab\" href=\"#\"><strong>Atlas</strong><span class=\"ds-lab-rail\"></span><span class=\"ds-status\">Planned</span></a>",
+      "css": ".ds-lab{display:flex;align-items:center;gap:.65rem;min-height:44px;color:#f5f2e8;text-decoration:none;font:400 1rem Figtree,sans-serif}.ds-lab:hover strong{text-decoration:underline}.ds-lab:focus-visible{outline:2px solid #ffc482;outline-offset:4px}.ds-lab-rail{flex:1;border-top:3px dashed #637087}.ds-status{border:1px solid currentColor;border-radius:999px;padding:.2rem .65rem;font-size:.85rem;font-weight:700}"
+    },
+    {
+      "name": "Contact Terminal",
+      "kind": "card",
+      "refersTo": "contact-terminal",
+      "description": "House-amber terminus at the end of an 8px amber rail.",
+      "html": "<div class=\"ds-contact\"><div class=\"ds-contact-box\"><h2>Contact</h2><p>Have a project in mind? Let’s talk.</p><a href=\"#\">GitHub</a></div></div>",
+      "css": ".ds-contact{display:flex;align-items:center}.ds-contact::before{content:\"\";flex:1;border-top:8px solid #ffc482;border-radius:999px}.ds-contact-box{width:min(100% - 1.5rem,24rem);padding:2rem;border-radius:1rem;background:#ffc482;color:#101522;font:400 1rem Figtree,sans-serif}.ds-contact-box h2{margin:0;font:640 2rem Unbounded,sans-serif;letter-spacing:-.035em}.ds-contact-box a{color:inherit;text-decoration:underline}.ds-contact-box a:focus-visible{outline:2px solid currentColor;outline-offset:4px}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Night Platform Map",
+    "overview": "Every product is a line on a transit network drawn in Lance Wyman's Metro CDMX sign language. A line owns one saturated colour across its rail, its station plaques, its name plaque and its case-study header; its features are stations, each with one pictogram; planned work is a dashed line under construction. The default theme is a night platform: tinted blue-black ground, ivory signage type, colour carried only by the lines. The daylight theme is the same signage on a white ground with every line darkened to pass AA.\n\nDensity is medium and wayfinding-first. Pages are read like a map: rails lead the eye, plaques announce, stations enumerate. Depth is flat; hierarchy comes from rail thickness, colour ownership and type scale, never from shadow.",
+    "keyCharacteristics": [
+      "One colour per line, owning rail, plaques and accents for that project everywhere it appears.",
+      "Thick round-capped rails (5, 8 and 12px) as the primary structural device, including on the case-study index.",
+      "Rounded-square station plaques with a single Lucide pictogram, line-coloured with ground-coloured ink.",
+      "Pill termini and pill controls; 1rem rounded plaques for line heads and panels.",
+      "Wide geometric display face for headings and line names, humane sans for reading, mono only for data.",
+      "Dashed strokes mean \"planned / under construction\" and nothing else."
+    ],
+    "rules": [
+      {
+        "name": "The Line Owns Its Colour Rule",
+        "body": "A project's colour appears only on that project's rails, plaques, station icons and accent text; never on another project or as general decoration.",
+        "section": "colors"
+      },
+      {
+        "name": "The Daylight Darkening Rule",
+        "body": "Every line colour ships as a night/day pair; the day value is the night hue darkened until line text and line-ink-on-fill pass AA on white.",
+        "section": "colors"
+      },
+      {
+        "name": "The Tinted Night Rule",
+        "body": "The dark ground is blue-black (`night-ground`), never #000.",
+        "section": "colors"
+      },
+      {
+        "name": "The Signage Face Rule",
+        "body": "Unbounded is for headings, line names and terminus labels; it never sets running text.",
+        "section": "typography"
+      },
+      {
+        "name": "The Mono Is Data Rule",
+        "body": "Mono appears only on numbers and machine values, never as a styling voice for labels or headings.",
+        "section": "typography"
+      },
+      {
+        "name": "The Flat Platform Rule",
+        "body": "No box-shadow or drop-shadow. Separate surfaces with a tonal step or a hairline.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do give every new project a night/day line colour pair in `projects.ts` and let `--line` resolve from it.",
+      "Do draw structure with rails (5/8/12px, round caps) and stations before reaching for boxes.",
+      "Do keep one pictogram per station plaque, line-coloured fill with `--line-ink` icon.",
+      "Do keep every interactive target at 44px or more and every focus ring in the current line colour.",
+      "Do render the static final state under reduced motion: no draw-in, no lift."
+    ],
+    "donts": [
+      "Don't use dashed strokes for shipped work; dashed means planned or learning.",
+      "Don't use shadows; the platform is flat.",
+      "Don't use a project's line colour outside that project.",
+      "Don't set the dark ground to pure black or use untinted greys.",
+      "Don't set running text in Unbounded or labels in mono."
+    ]
+  }
+}
