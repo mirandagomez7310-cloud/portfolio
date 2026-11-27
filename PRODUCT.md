@@ -30,7 +30,7 @@ Software hecho para negocios y personas reales en México, con disciplina de ing
 - Next.js App Router, TypeScript strict, Tailwind, Motion, Lucide, pnpm, Vercel.
 - Proyectos centralizados en `src/data/projects.ts`; datos personales en `src/config/site.ts`.
 - Estados de proyecto: Planned, In Progress, In Use, Live, Archived.
-- Repos públicos a la fecha (2026-11-26): solo `decisionos`. restaurantos, fittrack y mi-dia son privados: no se enlazan hasta que sean públicos.
+- Repos públicos (2026-11-26): `decisionos`, `restaurantos`, `fittrack` y `portfolio`. `mi-dia` queda privado a propósito (contiene la rutina personal de Miranda) y no se enlaza.
 - LinkedIn y correo: sin definir; ocultos hasta configurarse.
 - Metadatos de GitHub solo de la API pública, con fallback si no responde. Nunca tokens.
 

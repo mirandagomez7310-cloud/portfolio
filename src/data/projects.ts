@@ -74,6 +74,7 @@ const work: ProjectInput[] = [
   {
     ...projectDefaults,
     id: "restaurantos", slug: "restaurantos", title: "restaurantOS",
+    githubUrl: "https://github.com/mirandagomez7310-cloud/restaurantos",
     category: "operations", status: "in-use", featured: true, displayOrder: 2,
     tagline: { en: "Daily operations for a family-run restaurant.", es: "Operación diaria para un restaurante familiar." },
     description: { en: "restaurantOS runs daily at La Isla, a charcoal-grill restaurant in Cuautitlán Izcalli. Three people use it from Android phones while on their feet.", es: "restaurantOS se usa a diario en La Isla, una parrilla al carbón en Cuautitlán Izcalli. Tres personas lo usan de pie desde teléfonos Android." },
@@ -97,6 +98,7 @@ const work: ProjectInput[] = [
   {
     ...projectDefaults,
     id: "fittrack", slug: "fittrack", title: "FitTrack",
+    githubUrl: "https://github.com/mirandagomez7310-cloud/fittrack",
     category: "local-first", status: "in-progress", featured: false, displayOrder: 3,
     tagline: { en: "Offline workout logging with a portable backup.", es: "Registro de entrenamientos sin conexión con respaldo portable." },
     description: { en: "A workout log designed around recording a three-exercise session in under a minute and keeping the data recoverable.", es: "Registro diseñado para anotar una sesión de tres ejercicios en menos de un minuto y mantener los datos recuperables." },
