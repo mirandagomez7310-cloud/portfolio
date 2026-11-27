@@ -29,7 +29,7 @@ Guarda las imágenes en `public/projects/<slug>/` y registra sus rutas y textos 
 
 Edita el nombre, el rol y los enlaces en `src/config/site.ts`. Los enlaces con valor `null` se ocultan.
 
-En Vercel, importa el repositorio y selecciona Next.js como framework. Vercel detecta pnpm mediante el campo `packageManager`. Define `NEXT_PUBLIC_SITE_URL` con la URL pública de producción para los metadatos, el sitemap y robots. Consulta `.env.example` para la configuración local.
+En Vercel, importa el repositorio y selecciona Next.js como framework. Vercel detecta pnpm mediante el campo `packageManager`. Los metadatos, el sitemap y robots usan sola la URL de producción de Vercel (`VERCEL_PROJECT_PRODUCTION_URL`); define `NEXT_PUBLIC_SITE_URL` solo si quieres forzar otra (p. ej. un dominio propio antes de asignarlo). Consulta `.env.example` para la configuración local.
 
 ## English summary
 
